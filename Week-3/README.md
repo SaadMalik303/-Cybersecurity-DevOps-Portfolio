@@ -1,1 +1,1 @@
-# Week 3 - Scripting and Version Control
+# Week 3 - Bash and Python Scripting
